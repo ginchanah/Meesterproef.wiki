@@ -1,1 +1,1 @@
-Welcome to the Meesterproef wiki!
+Welcome to the Glossary Item Animation Designrationale!
