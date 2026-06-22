@@ -18,7 +18,7 @@ Wat heb ik vandaag gedaan?
 - Codestandaarden opgezet
 - Slides gemaakt voor briefing met de opdrachtgever
 - Alvast wat testjes uitgewerkt voor het woord “Threshold” → met sibling-index() en animatie laat ik de <span>’s naar boven en naar beneden bewegen
-
+obsidian://open?vault=Obsidian%20Vault&file=images%2FBildschirmaufnahme%202026-05-19%20um%2016.10.21.mov
 ![[Bildschirmaufnahme 2026-05-19 um 16.10.21.mov]]
 
 ## Woensdag:
