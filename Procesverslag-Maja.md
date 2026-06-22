@@ -96,11 +96,11 @@ Wat heb ik vandaag gedaan:
 
 - Astro verder opzetten
     
-    ![[Bildschirmfoto 2026-05-29 um 11.26.10.png]]
+<img width="349" height="748" alt="Bildschirmfoto 2026-05-29 um 11 26 10" src="https://github.com/user-attachments/assets/737c4a2c-e305-475c-a8aa-c2f6cf84f9e1" />
     
 - general.css
     
-    ![[Bildschirmfoto 2026-05-29 um 11.26.35.png]]
+<img width="1010" height="844" alt="Bildschirmfoto 2026-05-29 um 11 26 35" src="https://github.com/user-attachments/assets/f5653cbc-aaae-4015-96ae-098adf2527be" />
     
 - Code Conventions meer netjes opschrijven
     
@@ -130,11 +130,14 @@ Wat heb ik vandaag gedaan:
 - Ik ben vandaag bezig geweest met soort design system opstellen met components uit Figma, die we dan makkelijk naar code kunnen omzetten. Ik heb een aantal components gedefinieerd en ook margins en text-opmaakt gedefinieerd.![[Bildschirmfoto 2026-06-02 um 14.54.23.png]]
 - Ik heb vandaag de data.json opgezet, tot nu toe vooral met mijn eigen term intra-action omdat ik daarvan alle informatie had liggen. Maar ik heb al een aantal egde-cases bedacht, en heb het mogelijk gemaakt om meerder sections class namen mee te geven zodat we de layout heel makkelijk kunnen veranderen.   ![[Bildschirmfoto 2026-06-02 um 14.51.43.png]]
 - Ik heb vandaag de accessibility van onze website in de huidige staat gecheckt, en heb de sections die we nu genereren voor de animaties een automatische visually-hidden h2 gegeven. Verder heb ik mijn eigen animatie voor de screenreader verborgen en in plaats daarvan een uitgebreide aria-label toegevoegd.
-![[Bildschirmfoto 2026-06-02 um 14.36.40.png]]
-![[Bildschirmfoto 2026-06-02 um 14.48.49.png]]
+
+<img width="841" height="294" alt="Bildschirmfoto 2026-06-02 um 14 36 40" src="https://github.com/user-attachments/assets/f9887570-4ee7-4e06-8159-ff8b4264dbf6" />
+<img width="911" height="216" alt="Bildschirmfoto 2026-06-02 um 14 48 49" src="https://github.com/user-attachments/assets/ee18162b-1e32-47dc-afff-ced198b9946d" />
+
 - Ik heb mijn woord intra-action responsive gemaakt bij een fullscreen implementatie in de website
-![[Bildschirmfoto 2026-06-02 um 14.55.28.png]]
-![[Bildschirmfoto 2026-06-02 um 14.55.42.png]]
+<img width="1224" height="807" alt="Bildschirmfoto 2026-06-02 um 14 55 28" src="https://github.com/user-attachments/assets/59359c85-b85c-424e-89f1-f1582dd90a65" />
+<img width="576" height="749" alt="Bildschirmfoto 2026-06-02 um 14 55 42" src="https://github.com/user-attachments/assets/2ba8921b-2d02-4fd7-aa21-431b2d20bf83" />
+
 - Designrationale bijwerken
 
 ## Woensdag
@@ -144,10 +147,11 @@ Wat heb ik vandaag gedaan?
 - workshop code nakijken met Cyd, betere opzet van de data als json
 - workshop javascript gevorderden met Jad
 - ik heb de hele dag eraan gewerkt om de json goed te formatteren en de paginas op basis daarvan te laten genereren. Ik heb hiervoor eigenlijk alles moeten aanpassen, omdat we ook op de main al op een andere manier alle termen ophaalden, en op de detailpagina natuurlijk ook. Maar het is gelukt! Morgen ga ik vooral nog aan de slag met de components uit Figma omzetten, zodat we de pagina daadwerkelijk helemaal met volledige vormgeving vanuit de data.js kunnen laten genereren. Want nu haal ik de data op maar nog geen vormgeving!
-![[Bildschirmfoto 2026-06-03 um 16.01.27.png]]
-![[Bildschirmfoto 2026-06-03 um 16.04.13.png]]
-![[Bildschirmfoto 2026-06-03 um 16.05.12.png]]
-![[Bildschirmfoto 2026-06-03 um 16.06.09.png]]
+
+<img width="940" height="441" alt="Bildschirmfoto 2026-06-03 um 16 01 27" src="https://github.com/user-attachments/assets/f0ae64ca-c583-4724-818e-220a78ea4410" />
+<img width="937" height="433" alt="Bildschirmfoto 2026-06-03 um 16 04 13" src="https://github.com/user-attachments/assets/f02a4a2f-07ab-4dc3-8cd0-9c1f2034754e" />
+<img width="939" height="736" alt="Bildschirmfoto 2026-06-03 um 16 05 12" src="https://github.com/user-attachments/assets/008f2b28-865b-4f8b-8109-9ad8c436d3be" />
+<img width="954" height="704" alt="Bildschirmfoto 2026-06-03 um 16 06 09" src="https://github.com/user-attachments/assets/25eae3e2-92c4-4bed-953e-3cba8344a2b9" />
 
 
 ## Donderdag
@@ -162,7 +166,7 @@ Wat heb ik vandaag gedaan?
 
 - classes aangemaakt voor verschillende vormgeving sections
 - nog meer details toegevoegd aan data.js
-![[Bildschirmfoto 2026-06-08 um 10.53.20.png]]
+<img width="1090" height="286" alt="Bildschirmfoto 2026-06-08 um 10 53 20" src="https://github.com/user-attachments/assets/3ca6d5b9-24e0-4859-b5a0-811746af8c70" />
 
 ## Weekreflectie
 
@@ -179,10 +183,13 @@ En omdat ik hier bezig was met de eerste opzet, keek ik ook hier alvast naar toe
 Wat heb ik vandaag gedaan?
 
 -  Vandaag zijn we bezig geweest met een idee van Vasilis om meer ideeën op te doen voor de layout van de detailpagina. Hierbij hebben we de oefening "50 schetsen in 60 seconden" gedaan. Daarna hebben we onze schetsen met elkaar vergeleken en een schets gekozen om verder uit te werken als design in Figma.
-![[Bildschirmfoto 2026-06-08 um 11.08.40.png]]
+<img width="722" height="870" alt="Bildschirmfoto 2026-06-08 um 11 08 40" src="https://github.com/user-attachments/assets/2ae3138e-6267-4053-a72d-a4bb4f71366c" />
+
 - Verder heb ik vandaag voornamelijk gewerkt aan het overdracht document voor onze opdrachtgever. De structuur van onze website staat inmiddels al best goed, en we moeten voornamelijk nog de vormgeving iets meer netjes uitwerken, en nog meer animaties toevoegen. Maar omdat de opzet verder al redelijk af is, wilde ik alvast een uitleg document opzetten. Ik heb hiervoor vooral 3 onderdelen uitgewerkt: 
-	- het process van het toevoegen van een nieuwe glossary item, waar de data moet staan en waar je de animatie, css en javascript moet linken![[Bildschirmfoto 2026-06-08 um 14.16.26.png]]
-	- een uitleg van alle folders in ons bestand, zodat Marjolijn een grof overzicht heeft![[Bildschirmfoto 2026-06-08 um 14.16.50.png]]
+	- het process van het toevoegen van een nieuwe glossary item, waar de data moet staan en waar je de animatie, css en javascript moet linken!
+<img width="736" height="596" alt="Bildschirmfoto 2026-06-08 um 14 16 26" src="https://github.com/user-attachments/assets/81459e5b-646e-4be8-92ac-2773b9b44884" />
+	- een uitleg van alle folders in ons bestand, zodat Marjolijn een grof overzicht heeft
+<img width="727" height="702" alt="Bildschirmfoto 2026-06-08 um 14 16 50" src="https://github.com/user-attachments/assets/3ac5ab0e-cc7f-4e39-bf20-578c5a2cf392" />
 	- een gedetailleerde uitleg van de data.js, welke data waar staat, waarom, en welke opties de vormgeving beïnvloeden![[Bildschirmfoto 2026-06-08 um 14.17.10.png]]
 - Daarnaast heb ik vandaag een aantal algemene bux-fixes gedaan om alles wat fijner te laten werken. Ik heb de animatie-folder uit pages gehaald, omdat dat niet mogelijk is. Verder heb ik het mogelijk gemaakt om tekst bold te maken in de data.js en de images folder "media" genoemd. 
 
@@ -201,9 +208,11 @@ Wat heb ik vandaag gedaan:
 Wat heb ik vandaag gedaan:
 
 - Ik heb vandaag meer gebrainstormed voor nieuwe animaties, samen met Lisa. De termen die nog over zijn die Marjolijn graag wilt zien zijn allemaal best ingewikkeld. Ik was gister al begonnen met nadenken over interpassivity en control maar ook vandaag samen met Lisa kwamen we er niet echt uit. Daarom besloot ik om nog naar de andere termen te kijken. Voor interface kreeg ik toen wel een idee, dus ik besloot om daarme aan de slag te gaan.
-![[Bildschirmfoto 2026-06-10 um 11.29.05.png]]
-![[Bildschirmfoto 2026-06-10 um 11.29.27.png]]
-- Voor interface moest ik de tekst layout in data.js veranderen, want er was in een section zowel een quote als ook een normale tekst, en tot nu toen hadden wij alleen maar de optie voor een van de twee. ![[Bildschirmfoto 2026-06-10 um 11.36.44.png]]
+<img width="875" height="650" alt="Bildschirmfoto 2026-06-10 um 11 29 05" src="https://github.com/user-attachments/assets/3d1eddef-426c-4dd0-b93f-685fabd8e2e1" />
+<img width="865" height="651" alt="Bildschirmfoto 2026-06-10 um 11 29 27" src="https://github.com/user-attachments/assets/0a6d6578-d563-492b-a176-6282bce155e7" />
+
+- Voor interface moest ik de tekst layout in data.js veranderen, want er was in een section zowel een quote als ook een normale tekst, en tot nu toen hadden wij alleen maar de optie voor een van de twee. 
+<img width="668" height="215" alt="Bildschirmfoto 2026-06-10 um 11 36 44" src="https://github.com/user-attachments/assets/a4f93c7c-14f6-4d27-aa08-555c7797359b" />
 
 ## Donderdag
 
@@ -231,10 +240,11 @@ Wat heb ik vandaag gedaan:
 
 - uitleg document voor Marjolijn nog verder aangepast met uitleg over het opstarten van astro
 - Accessibility check gedaan en alles 
-![[Bildschirmfoto 2026-06-15 um 13.45.31.png]]
-![[Bildschirmfoto 2026-06-15 um 13.45.45.png]]
+<img width="1132" height="227" alt="Bildschirmfoto 2026-06-15 um 13 45 31" src="https://github.com/user-attachments/assets/b4e18681-05ad-4313-909a-a7e007c3ca64" />
+<img width="716" height="623" alt="Bildschirmfoto 2026-06-15 um 13 45 45" src="https://github.com/user-attachments/assets/d5d8d3d8-94c5-4ba5-83c2-53aa61d83b33" />
+
 - Ik heb me verder ermee bezig gehouden om een start- stop button aan te maken voor de animaties. Alleen roept iedereen zijn animaties momenteel anders aan, maar ik heb nu wel ervoor gezorgd dat iig alle animaties die via css animation aangeroepen worden gepauzeerd en gestart kunnen worden.
-![[Bildschirmfoto 2026-06-15 um 15.26.23.png]]
+<img width="925" height="526" alt="Bildschirmfoto 2026-06-15 um 15 26 23" src="https://github.com/user-attachments/assets/35b875ec-bcac-4873-b6a4-47b1d917db97" />
 
 
 ## Dinsdag
