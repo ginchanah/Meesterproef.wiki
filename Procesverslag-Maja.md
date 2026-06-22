@@ -127,8 +127,12 @@ Wat heb ik vandaag gedaan:
 ## Dinsdag 
 
 Wat heb ik vandaag gedaan:
-- Ik ben vandaag bezig geweest met soort design system opstellen met components uit Figma, die we dan makkelijk naar code kunnen omzetten. Ik heb een aantal components gedefinieerd en ook margins en text-opmaakt gedefinieerd.![[Bildschirmfoto 2026-06-02 um 14.54.23.png]]
-- Ik heb vandaag de data.json opgezet, tot nu toe vooral met mijn eigen term intra-action omdat ik daarvan alle informatie had liggen. Maar ik heb al een aantal egde-cases bedacht, en heb het mogelijk gemaakt om meerder sections class namen mee te geven zodat we de layout heel makkelijk kunnen veranderen.   ![[Bildschirmfoto 2026-06-02 um 14.51.43.png]]
+- Ik ben vandaag bezig geweest met soort design system opstellen met components uit Figma, die we dan makkelijk naar code kunnen omzetten. Ik heb een aantal components gedefinieerd en ook margins en text-opmaakt gedefinieerd.
+<img width="1070" height="824" alt="Bildschirmfoto 2026-06-02 um 14 54 23" src="https://github.com/user-attachments/assets/a332041a-1ab6-4dc3-806e-5340d00daf5e" />
+
+- Ik heb vandaag de data.json opgezet, tot nu toe vooral met mijn eigen term intra-action omdat ik daarvan alle informatie had liggen. Maar ik heb al een aantal egde-cases bedacht, en heb het mogelijk gemaakt om meerder sections class namen mee te geven zodat we de layout heel makkelijk kunnen veranderen.  
+<img width="702" height="809" alt="Bildschirmfoto 2026-06-02 um 14 51 43" src="https://github.com/user-attachments/assets/15227c83-f190-46d9-a3f2-a8f5f033134e" />
+
 - Ik heb vandaag de accessibility van onze website in de huidige staat gecheckt, en heb de sections die we nu genereren voor de animaties een automatische visually-hidden h2 gegeven. Verder heb ik mijn eigen animatie voor de screenreader verborgen en in plaats daarvan een uitgebreide aria-label toegevoegd.
 
 <img width="841" height="294" alt="Bildschirmfoto 2026-06-02 um 14 36 40" src="https://github.com/user-attachments/assets/f9887570-4ee7-4e06-8159-ff8b4264dbf6" />
@@ -190,7 +194,9 @@ Wat heb ik vandaag gedaan?
 <img width="736" height="596" alt="Bildschirmfoto 2026-06-08 um 14 16 26" src="https://github.com/user-attachments/assets/81459e5b-646e-4be8-92ac-2773b9b44884" />
 	- een uitleg van alle folders in ons bestand, zodat Marjolijn een grof overzicht heeft
 <img width="727" height="702" alt="Bildschirmfoto 2026-06-08 um 14 16 50" src="https://github.com/user-attachments/assets/3ac5ab0e-cc7f-4e39-bf20-578c5a2cf392" />
-	- een gedetailleerde uitleg van de data.js, welke data waar staat, waarom, en welke opties de vormgeving beïnvloeden![[Bildschirmfoto 2026-06-08 um 14.17.10.png]]
+	- een gedetailleerde uitleg van de data.js, welke data waar staat, waarom, en welke opties de vormgeving beïnvloeden
+<img width="736" height="720" alt="Bildschirmfoto 2026-06-08 um 14 17 10" src="https://github.com/user-attachments/assets/4c84dfe8-5711-4c1b-a155-121ce1675136" />
+
 - Daarnaast heb ik vandaag een aantal algemene bux-fixes gedaan om alles wat fijner te laten werken. Ik heb de animatie-folder uit pages gehaald, omdat dat niet mogelijk is. Verder heb ik het mogelijk gemaakt om tekst bold te maken in de data.js en de images folder "media" genoemd. 
 
 
