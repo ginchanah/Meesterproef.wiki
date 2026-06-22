@@ -18,8 +18,8 @@ Wat heb ik vandaag gedaan?
 - Codestandaarden opgezet
 - Slides gemaakt voor briefing met de opdrachtgever
 - Alvast wat testjes uitgewerkt voor het woord “Threshold” → met sibling-index() en animatie laat ik de <span>’s naar boven en naar beneden bewegen
-obsidian://open?vault=Obsidian%20Vault&file=images%2FBildschirmaufnahme%202026-05-19%20um%2016.10.21.mov
-![[Bildschirmaufnahme 2026-05-19 um 16.10.21.mov]]
+
+https://github.com/user-attachments/assets/a4012b68-0626-420d-861a-4a2fc581dd60
 
 ## Woensdag:
 
@@ -30,10 +30,7 @@ Wat heb ik vandaag gedaan?
 - Workshop van Jad over samenwerken
     
 - Ideen verzamelen en testjes maken voor het woord “Intra-action”. Spelen met mix-blend-modes die samen een woord uit het donker laten verschijnen
-    
-    ![[IMG_1263.HEIC.heic]]
-
-![[Bildschirmfoto 2026-05-20 um 15.52.19.png]]
+<img width="1005" height="694" alt="Bildschirmfoto 2026-05-20 um 15 52 19" src="https://github.com/user-attachments/assets/f389f0bc-7cb8-453d-bf27-a0d403d98b29" />
 
 ## Donderdag:
 
@@ -41,7 +38,7 @@ Wat heb ik vandaag gedaan?
 
 - Vandaag heb ik een algemene JS functie in ons project toegevoegd zodat we sibling-index() in CSS niet hoeven te gebruiken (omdat het niet overal wordt ondersteund)
     
-    ![[Bildschirmfoto 2026-05-26 um 15.30.32.png]]
+<img width="596" height="300" alt="Bildschirmfoto 2026-05-26 um 15 30 32" src="https://github.com/user-attachments/assets/0c6b7f31-af7e-4a75-8070-ce1e6a24bac9" />
     
 - Verder heb ik me bezig gehouden met de initiele setup van de website en alle grofe onderdelen die wij nodig hebben
     
@@ -69,11 +66,10 @@ Voor de "intra-action" animatie ben ik voor het eerst echt goed bezig geweest me
 
 - Vandaag ben ik verder gegaan met mijn Intra-action animatie. De mix-blend-mode werkte, dus ik dacht dat het leuk zou zijn om de woorden met animation-delay te animeren zodat ze allemaal door elkaar gaan en het woord alleen maar soms leesbaar wordt, als alles goed samenwerkt. Verder heb ik ook nog drag&drop toegevoegd zodat er meer user-interaction is!
 
-![[Bildschirmaufnahme 2026-05-26 um 15.33.09.mov]]
+https://github.com/user-attachments/assets/1dd72aa3-0548-4206-a76e-b697933fd64e
 
 - Verder ben ik aan de slag gegaan met een eerste Figma Design. Het was mijn leerdoel om meer visueel te gaan werken dus ik wilde graag het Figma ontwerp doen. Het is nu nog heel simpel, maar in principe wil Marjolijn ook simpel. Ik ga hier nog verder mee spelen en ook de detail-paginas ontwerpen. Daarna ga ik alle afstanden en groottes definiëren.
-
-![[Bildschirmfoto 2026-05-26 um 15.36.01.png]]
+<img width="660" height="725" alt="Bildschirmfoto 2026-05-26 um 15 36 01" src="https://github.com/user-attachments/assets/9d3aecc0-ba44-4a66-965a-a389147d686b" />
 
 ## Woensdag:
 
@@ -83,8 +79,8 @@ Wat heb ik vandaag gedaan?
     
 - verder gewerkt aan het Figma ontwerp voor de detailpagina
     
-    ![[Bildschirmfoto 2026-05-27 um 12.59.10.png]]
-    
+<img width="593" height="674" alt="Bildschirmfoto 2026-05-27 um 12 59 10" src="https://github.com/user-attachments/assets/aa0bf0c9-143b-41c6-9d8d-13f20c8a2f88" />
+
 
 ## Donderdag:
 
