@@ -320,7 +320,7 @@ En uiteindelijk hadden we niet meer genoeg tijd om de knop bij alle animaties er
 ## Eindreflectie
 
 Leerdoelen:
-###Toegankelijkheid
+### Toegankelijkheid
 **Ik ga ervoor zorgen dat mijn meesterproef website helemaal toegankelijk is voor screenreaders, toetsenbord gebruikers en mensen met een andere visuele en motorieke beperkingen. ik heb het gevoel dat ik wel al best wat dingen weet over toegankelijkheid, maar dat ik het op het moment dat ik aan de slag ga met coole vormgeving en interacties toch vaak niet meer erop let om toegankelijkheid toe te passen.**
 
 Na afloop van de meesterproef zie ik weer waarom ik dit leerdoel überhaupt voor mezelf had gezet. 
@@ -338,7 +338,7 @@ Daarom hebben we deze dingen allemaal niet gedaan, maar ik vind het wel jammer, 
 
 Uiteindelijk heb ik wel mijn best gedaan voor toegankelijkheid maar heb toch niet gaan designen voor toegankelijkheid en heb veel toegankelijkheid toch pas aan het einde toegevoegd als een extra, bovenop bestaande dingen, wat het moeilijk maakte om echt leuke toegankelijke ervaringen te creëren. En dat is jammer maar ergens zie ik ook niet hoe ik het gegeven de opdracht en de tijd daadwerkelijk anders had kunnen doen.
 
-###Visueel werken
+### Visueel werken
 **Ik wil meer creatief spelen met de technieken die ik in de minor heb geleerd. Ik heb het gevoel dat ik steeds veel meer bezig ben met mijn code snappen en nieuwe dingen te leren en daardoor mijn vormgeving achteruit gaat. Vaak heb ik technisch ingewikkelde projecten waarmee ik visueel niet echt blij ben. Dus ik wil tijdens de meesterproef ook weer meer visueel creatief werken.**
 
 Ik heb mijn best gedaan om ze veel mogelijk creatief te werken, maar toch heb ik waarschijnlijk meer technische dingen gedaan en geleerd tijdens de meesterproef dan visualisatie en design. Dit zeg ik, omdat ik wel een aantal beginnetjes heb gemaakt aan animaties, maar toch uiteindelijk maar 1 animatie in de website heb staan, omdat ik daarna ben gaan focussen op het opzetten van de astro templates en de json data formattering. 
@@ -350,7 +350,7 @@ Daarnaast heb ik ook wat creatieve methodes toegepast bij het brainstormen voor 
 We hebben tijdens de opleiding vaker vakken gehad waarbij we dit soort oefeningen moesten doen, maar omdat ik voornamelijk technische vakken heb gekozen heb ben ik eigenlijk helemaal niet meer bezig geweest met dat soort dingen. En het was toch fijn om te zien hoe dat je creativiteit kan aanwakkeren, en het gaf me wat meer vertrouwen dat ik toch creatiever kon zijn dan ik dacht. Dus dat was fijn! Vanaf nu wil ik graag weer meer van dat soort oefeningen doen als ik het gevoel heb dat ik creatief vastloop.
 
 
-###Perfectionisme
+### Perfectionisme
 **Tijdens de meesterproef ga ik mijn best doen om niet vast te lopen op kleine details. Ik ga vaker feedback vragen en doorgaan, ook al zijn dingen niet perfect maar gewoon goed genoeg. Ik wordt vaak gefrustreerd als dingen niet meteen lukken, en ik wil leren minder gefrustreed te zijn.**
 
 Ik heb het gevoel dat ik tijdens dit project mijn perfectionisme best goed kon loslaten. Maar ik heb het gevoel dat dit ook heel erg aan mijn groepje lag. Mijn grootste probleem met perfectionisme is vaak dat ik te veel van mezelf verwacht, maar ook dat ik te veel van anderen verwacht. En ik kan best snel gefrustreerd raken als andere mensen dingen niet zo doen zoals ik het wil of heb bedacht. En dit gevoel had ik in dit project (bijna) helemaal niet. We hebben een heel goede takenverdeling gedaan, veel gecommuniceerd en goed samengewerkt en daardoor was liep de samenwerking op technisch vlak eigenlijk heel soepel, en daardoor was ik ook niet zo gestrest om mijn werk en die van anderen. 
